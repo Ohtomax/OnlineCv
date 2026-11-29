@@ -325,13 +325,17 @@ function App() {
         <section id="home" className="hero container">
           <div className="hero-copy">
             <div className="eyebrow hero-anim hero-anim-1"><span className="eyebrow-line" /> FULL-STACK CLOUD DEVELOPER</div>
-            <h1 className="hero-anim hero-anim-2">Software Engineer<br /> <em>&amp; AI Engineer.</em></h1>
+            <h1 className="hero-anim hero-anim-2">Thoughtful<br />digital <em>experiences.</em></h1>
             <div className="typewriter-bar hero-anim hero-anim-3" aria-live="polite">
               <span className="typewriter-prompt">&gt;</span>
               <span className="typewriter-text">{typedText}</span>
               <span className="typewriter-cursor" aria-hidden="true">_</span>
             </div>
             <p className="hero-intro hero-anim hero-anim-3">Hey, I’m <strong>Wesly Cunanan.</strong> I’m a computer science student building full-stack web applications, deploying them to the cloud, and integrating AI features like Gemini-powered study summaries.</p>
+            <ul className="hero-roles hero-anim hero-anim-4" aria-label="Engineering roles">
+              <li>Software Engineer</li>
+              <li>AI Engineer</li>
+            </ul>
             <div className="hero-actions hero-anim hero-anim-4"><a className="button button-primary" href="#work">Explore my work <Arrow /></a><a className="text-link" href={asset('certfolder/Wesly_Cunanan_CV.pdf')} target="_blank" rel="noopener noreferrer">View my CV <Arrow diagonal /></a></div>
             <div className="hero-meta hero-anim hero-anim-5"><span>BASED IN</span><strong>Angeles City, Philippines</strong><span className="meta-divider" /><span>STACK</span><strong>React · TypeScript · Node.js · PostgreSQL</strong></div>
           </div>

@@ -293,7 +293,7 @@ button:focus-visible {
 }
 
 .hero h1 {
-  font-size: clamp(54px, 5.8vw, 84px);
+  font-size: clamp(54px, 6vw, 92px);
   margin: 26px 0 18px;
   color: #ffffff;
 }
@@ -360,11 +360,32 @@ button:focus-visible {
   font-weight: 600;
 }
 
+.hero-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-roles li {
+  padding: 6px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
 .hero-actions {
   display: flex;
   align-items: center;
   gap: 28px;
-  margin-top: 32px;
+  margin-top: 20px;
 }
 
 .button {
