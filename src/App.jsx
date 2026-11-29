@@ -24,6 +24,15 @@ const projects = [
   },
   {
     number: '03',
+    type: 'FULL-STACK / AI PLATFORM',
+    title: 'Quill Quiz',
+    subtitle: 'AI-Powered Study Platform',
+    description: 'A full-stack React, TypeScript, and Express study platform with autosaving rich-text notes, Gemini-powered summaries linked to source notes, and interactive quizzes with practice and exam modes, retakes, and progress tracking.',
+    tags: ['React', 'TypeScript', 'Express', 'Google Gemini'],
+    url: 'https://quill-quiz.vercel.app/',
+  },
+  {
+    number: '04',
     type: 'FRONT-END DEVELOPMENT',
     title: 'Purrfectly Stitched',
     subtitle: 'E-Commerce Platform',
@@ -32,7 +41,7 @@ const projects = [
     url: 'https://github.com/TrustTheGuardian/Web-based-E-commerce-platform-for-Purrfectly-Stitched-',
   },
   {
-    number: '04',
+    number: '05',
     type: 'CLIENT-SIDE APP',
     title: 'Virtual Cooking Web App',
     subtitle: 'Simulation Experience',
@@ -41,7 +50,7 @@ const projects = [
     url: 'https://virtual-cooking-web-app-two.vercel.app',
   },
   {
-    number: '05',
+    number: '06',
     type: 'AUTOMATION & BACKEND',
     title: 'DOST Web Scraper & Alert System',
     subtitle: 'Automated Scraper',
@@ -50,7 +59,7 @@ const projects = [
     url: 'https://github.com/Ohtomax',
   },
   {
-    number: '06',
+    number: '07',
     type: 'MOBILE DEVELOPMENT',
     title: 'FitJourneySync',
     subtitle: 'Fitness & Nutrition Tracker',
@@ -75,6 +84,7 @@ const certificates = [
 
 const tickerItems = [
   'REACT & TYPESCRIPT',
+  'GOOGLE GEMINI · AI INTEGRATION',
   'NODE.JS · EXPRESS · PRISMA',
   'POSTGRESQL · SUPABASE · FIREBASE · REDIS',
   'AWS CLOUD · DOCKER · POSTMAN · N8N',
@@ -100,6 +110,7 @@ const toolkit = [
   'Postman',
   'n8n',
   'Tailwind CSS',
+  'Google Gemini',
   'Power BI',
 ]
 
@@ -108,6 +119,7 @@ const typedPhrases = [
   'Node.js, Express & Prisma REST APIs',
   'PostgreSQL, Supabase & Redis Databases',
   'AWS Cloud, Docker & n8n Automation',
+  'AI Features with Google Gemini',
 ]
 
 function Arrow({ diagonal = false }) {
@@ -312,14 +324,14 @@ function App() {
       <main id="main">
         <section id="home" className="hero container">
           <div className="hero-copy">
-            <div className="eyebrow hero-anim hero-anim-1"><span className="eyebrow-line" /> PORTFOLIO // FULL-STACK DEVELOPER</div>
-            <h1 className="hero-anim hero-anim-2">Thoughtful<br />digital <em>experiences.</em></h1>
+            <div className="eyebrow hero-anim hero-anim-1"><span className="eyebrow-line" /> FULL-STACK CLOUD DEVELOPER</div>
+            <h1 className="hero-anim hero-anim-2">Software Engineer<br /> <em>&amp; AI Engineer.</em></h1>
             <div className="typewriter-bar hero-anim hero-anim-3" aria-live="polite">
               <span className="typewriter-prompt">&gt;</span>
               <span className="typewriter-text">{typedText}</span>
               <span className="typewriter-cursor" aria-hidden="true">_</span>
             </div>
-            <p className="hero-intro hero-anim hero-anim-3">Hey, I’m <strong>Wesly Cunanan.</strong> A full-stack developer and computer science student building modern web applications with React, TypeScript, Node.js, and cloud infrastructure.</p>
+            <p className="hero-intro hero-anim hero-anim-3">Hey, I’m <strong>Wesly Cunanan.</strong> I’m a computer science student building full-stack web applications, deploying them to the cloud, and integrating AI features like Gemini-powered study summaries.</p>
             <div className="hero-actions hero-anim hero-anim-4"><a className="button button-primary" href="#work">Explore my work <Arrow /></a><a className="text-link" href={asset('certfolder/Wesly_Cunanan_CV.pdf')} target="_blank" rel="noopener noreferrer">View my CV <Arrow diagonal /></a></div>
             <div className="hero-meta hero-anim hero-anim-5"><span>BASED IN</span><strong>Angeles City, Philippines</strong><span className="meta-divider" /><span>STACK</span><strong>React · TypeScript · Node.js · PostgreSQL</strong></div>
           </div>
@@ -372,10 +384,12 @@ function App() {
               ) : project.number === '02' ? (
                 <div className="fitness-art"><span>GIT</span><span>FOLIO<span className="art-dot">.</span></span></div>
               ) : project.number === '03' ? (
-                <div className="commerce-art"><span className="commerce-star">◈</span><span>purrfectly<br /><i>stitched.</i></span></div>
+                <div className="fitness-art"><span>QUILL</span><span>QUIZ<span className="art-dot">.</span></span></div>
               ) : project.number === '04' ? (
-                <div className="fitness-art"><span>VIRTUAL</span><span>COOKING<span className="art-dot">.</span></span></div>
+                <div className="commerce-art"><span className="commerce-star">◈</span><span>purrfectly<br /><i>stitched.</i></span></div>
               ) : project.number === '05' ? (
+                <div className="fitness-art"><span>VIRTUAL</span><span>COOKING<span className="art-dot">.</span></span></div>
+              ) : project.number === '06' ? (
                 <div className="fitness-art"><span>DOST</span><span>SCRAPER<span className="art-dot">.</span></span></div>
               ) : (
                 <div className="fitness-art"><span>FIT</span><span>TRACKER<span className="art-dot">.</span></span></div>
@@ -383,7 +397,7 @@ function App() {
               <span className="art-bottom">DESIGNED TO MAKE AN IDEA REAL <span>↗</span></span>
             </div>
             <div className="project-info">
-              <div className="project-meta">{project.type} <span>{project.number} / 06</span></div>
+              <div className="project-meta">{project.type} <span>{project.number} / {String(projects.length).padStart(2, '0')}</span></div>
               <h3>{project.title}</h3>
               <p>{project.description}</p>
               <div className="project-footer">

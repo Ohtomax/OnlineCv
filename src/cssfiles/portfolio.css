@@ -293,7 +293,7 @@ button:focus-visible {
 }
 
 .hero h1 {
-  font-size: clamp(54px, 6vw, 92px);
+  font-size: clamp(54px, 5.8vw, 84px);
   margin: 26px 0 18px;
   color: #ffffff;
 }
@@ -786,6 +786,13 @@ button:hover .arrow-diag {
     radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.18) 0%, transparent 55%),
     radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.08) 0%, transparent 55%),
     linear-gradient(145deg, #1a1a1e 0%, #08080a 100%);
+  color: #e4e4e7;
+}
+
+.project-art-03 {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.15) 0%, transparent 58%),
+    linear-gradient(145deg, #1b1b1e 0%, #09090b 100%);
   color: #e4e4e7;
 }
 
